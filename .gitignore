@@ -1,0 +1,22 @@
+# === Runtime Data ===
+# Generated reports, cache, and logs are not versioned.
+# Uncomment the next line if you want to track historical reports.
+reports/
+cache/
+logs/
+
+# === OS Files ===
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# === Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Environment (must never be committed) ===
+.env
+.env.*
+*.secret
